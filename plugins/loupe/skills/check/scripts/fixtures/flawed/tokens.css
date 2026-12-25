@@ -1,0 +1,6 @@
+/* Colour tokens for the fixture. K10 checks that other files use these. */
+:root {
+  --ink: #111111;
+  --paper: #ffffff;
+  --accent: #0b5cad;
+}

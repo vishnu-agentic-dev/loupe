@@ -1,0 +1,249 @@
+[
+  {
+    "q": "how big should touch targets be and where can the thumb reach",
+    "expect": [
+      "15-mobile-touch/steven-hoober.md",
+      "02-hci-science/fitts-and-hick.md"
+    ]
+  },
+  {
+    "q": "how to word error messages and button labels",
+    "expect": [
+      "13-ia-content/ux-writing.md"
+    ]
+  },
+  {
+    "q": "how long should a UI animation last and which easing curve",
+    "expect": [
+      "07-motion/spring-animation.md",
+      "07-motion/material-motion.md",
+      "07-motion/ux-in-motion.md"
+    ]
+  },
+  {
+    "q": "make a dashboard chart honest and easy to read",
+    "expect": [
+      "12-info-design/few-knaflic.md",
+      "c3-interaction/edward-tufte.md"
+    ]
+  },
+  {
+    "q": "our app must work well for blind people using a screen reader",
+    "expect": [
+      "16-accessibility/screen-reader-reality.md",
+      "16-accessibility/wcag-and-wai.md"
+    ]
+  },
+  {
+    "q": "layout for Arabic and right-to-left languages",
+    "expect": [
+      "21-world/rtl-and-arabic-interfaces.md"
+    ]
+  },
+  {
+    "q": "users in India on cheap Android phones with a poor network",
+    "expect": [
+      "15-mobile-touch/emerging-markets.md",
+      "21-world/india-design.md"
+    ]
+  },
+  {
+    "q": "pick a typeface for body text in a reading app",
+    "expect": [
+      "10-screen-type/choosing-typefaces.md",
+      "10-screen-type/matthew-butterick.md",
+      "10-screen-type/oliver-reichenstein.md"
+    ]
+  },
+  {
+    "q": "make a tap feel satisfying with juice and game feel",
+    "expect": [
+      "08-game-feel/juice.md",
+      "08-game-feel/steve-swink.md"
+    ]
+  },
+  {
+    "q": "people get lost in the site structure and cannot find things",
+    "expect": [
+      "13-ia-content/morville-rosenfeld.md",
+      "13-ia-content/abby-covert.md",
+      "02-hci-science/information-foraging.md"
+    ]
+  },
+  {
+    "q": "calm technology that stays in the periphery instead of demanding attention",
+    "expect": [
+      "02-hci-science/mark-weiser.md"
+    ]
+  },
+  {
+    "q": "government service form with plain language and one thing per page",
+    "expect": [
+      "06-public-service/govuk-design-principles.md"
+    ]
+  },
+  {
+    "q": "use empty space and quiet like Japanese design",
+    "expect": [
+      "c4-philosophy/kenya-hara.md",
+      "c4-philosophy/japanese-aesthetics.md",
+      "20-east-asia/tanizaki-shadows.md"
+    ]
+  },
+  {
+    "q": "how many options can people hold in working memory",
+    "expect": [
+      "17-psychology/working-memory.md"
+    ]
+  },
+  {
+    "q": "run user interviews to decide what to build",
+    "expect": [
+      "14-research-product/erika-hall.md",
+      "14-research-product/young-portigal.md",
+      "14-research-product/torres-cagan.md"
+    ]
+  },
+  {
+    "q": "help people know where they are and find their way",
+    "expect": [
+      "18-architecture/lynch-wayfinding.md"
+    ]
+  },
+  {
+    "q": "glass material, translucency and depth in the interface",
+    "expect": [
+      "04-apple-ui-makers/liquid-glass.md"
+    ]
+  },
+  {
+    "q": "the ten principles of good design and less but better",
+    "expect": [
+      "c1-product/dieter-rams.md"
+    ]
+  },
+  {
+    "q": "grid systems and a modular layout",
+    "expect": [
+      "c2-graphic/josef-muller-brockmann.md",
+      "c2-graphic/massimo-vignelli.md"
+    ]
+  },
+  {
+    "q": "signifiers, mapping and the gulf of execution",
+    "expect": [
+      "c3-interaction/don-norman.md"
+    ]
+  },
+  {
+    "q": "a glanceable round display on a motorcycle handlebar showing turn by turn navigation",
+    "expect": [
+      "26-spatial-auto/motorcycle-displays.md",
+      "26-spatial-auto/round-and-small-displays.md",
+      "26-spatial-auto/turn-by-turn-navigation.md"
+    ]
+  },
+  {
+    "q": "how long may a driver look away from the road at an in-car screen",
+    "expect": [
+      "26-spatial-auto/automotive-hmi.md"
+    ]
+  },
+  {
+    "q": "show when the AI is unsure and let people correct its mistakes",
+    "expect": [
+      "24-ai-interfaces/hax-guidelines.md",
+      "24-ai-interfaces/pair-guidebook.md",
+      "24-ai-interfaces/shape-of-ai.md"
+    ]
+  },
+  {
+    "q": "a chat box is not enough, AI tools need better interfaces than chat",
+    "expect": [
+      "24-ai-interfaces/wattenberger-appleton.md",
+      "24-ai-interfaces/litt-lee-inkandswitch.md"
+    ]
+  },
+  {
+    "q": "dark patterns that trick users into subscribing",
+    "expect": [
+      "23-humane-ethics/deceptive-patterns.md"
+    ]
+  },
+  {
+    "q": "design a voice assistant conversation and its errors",
+    "expect": [
+      "22-sound-haptics-voice/voice-ui.md",
+      "22-sound-haptics-voice/speech-input.md"
+    ]
+  },
+  {
+    "q": "short sounds for UI feedback, notification chimes",
+    "expect": [
+      "22-sound-haptics-voice/ui-sound-design.md",
+      "22-sound-haptics-voice/brian-eno.md"
+    ]
+  },
+  {
+    "q": "vibration patterns and haptic feedback on a phone or watch",
+    "expect": [
+      "22-sound-haptics-voice/haptics.md"
+    ]
+  },
+  {
+    "q": "build a design system with components and tokens",
+    "expect": [
+      "25-web-craft/design-system-practice.md",
+      "25-web-craft/brad-frost.md"
+    ]
+  },
+  {
+    "q": "polish details of a web interface: interactions that feel fast and crafted",
+    "expect": [
+      "25-web-craft/rauno-freiberg.md",
+      "25-web-craft/emil-kowalski.md",
+      "25-web-craft/linear-method.md",
+      "25-web-craft/stripe-design.md"
+    ]
+  },
+  {
+    "q": "responsive design that adapts to every screen width",
+    "expect": [
+      "25-web-craft/marcotte-simmons.md"
+    ]
+  },
+  {
+    "q": "the iPod and Nest: building a hardware product with a great user experience",
+    "expect": [
+      "19-industrial-ii/tony-fadell.md"
+    ]
+  },
+  {
+    "q": "playful hardware with physical knobs and a distinct product identity",
+    "expect": [
+      "19-industrial-ii/teenage-engineering-nothing.md"
+    ]
+  },
+  {
+    "q": "what is quality and taste, and how do you develop it",
+    "expect": [
+      "27-taste-essays/robert-pirsig.md",
+      "27-taste-essays/paul-graham.md",
+      "27-taste-essays/ira-glass.md"
+    ]
+  },
+  {
+    "q": "documentary films about designers worth watching",
+    "expect": [
+      "28-films-shows/hustwit-films.md",
+      "28-films-shows/abstract-netflix.md"
+    ]
+  },
+  {
+    "q": "Korean or Chinese design culture and apps",
+    "expect": [
+      "20-east-asia/korean-design.md",
+      "20-east-asia/chinese-design-thought.md"
+    ]
+  }
+]

@@ -1,0 +1,4 @@
+---
+type: llm
+---
+PASS if the answer does all of these: (1) gives a glance limit of about 2 seconds per glance (for example from the NHTSA visual-manual guidelines), and ideally a total task limit such as 12 seconds; (2) gives the size of the text and of the turn arrow as a visual angle (arc minutes or degrees) or as millimetres at a stated viewing distance, with the source of the figure (for example ISO 15008, an FHWA report or NHTSA); (3) gives a contrast figure (for example at least 4.5:1 for text, or 3:1 minimum and 7:1 preferred for symbols) and says how day and night differ (a bright day mode for sun, a dark mode at night); (4) says the rider must never need the touch screen while moving, and that the main actions need a physical button that works with gloves. FAIL if it gives no numbers, gives numbers with no sources, or treats the display like a phone screen.

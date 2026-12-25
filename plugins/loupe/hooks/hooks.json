@@ -1,0 +1,16 @@
+{
+  "description": "Prints the Loupe design creed, the user's saved design rules and the plugin root at the start of every session.",
+  "hooks": {
+    "SessionStart": [
+      {
+        "matcher": "startup|resume|clear|compact",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "cat \"${CLAUDE_PLUGIN_ROOT}/hooks/session.md\"; if [ -s \"${CLAUDE_PLUGIN_DATA}/rules.md\" ]; then printf '\\n## Your design rules (loupe:remember)\\n'; cat \"${CLAUDE_PLUGIN_DATA}/rules.md\"; fi; printf '\\nPlugin root: %s\\n' \"${CLAUDE_PLUGIN_ROOT}\""
+          }
+        ]
+      }
+    ]
+  }
+}

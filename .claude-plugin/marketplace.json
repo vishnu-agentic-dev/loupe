@@ -1,0 +1,21 @@
+{
+  "name": "loupe",
+  "owner": {
+    "name": "vishnu-agentic-dev",
+    "url": "https://github.com/vishnu-agentic-dev"
+  },
+  "metadata": {
+    "description": "Loupe: design review and design knowledge for Claude Code."
+  },
+  "plugins": [
+    {
+      "name": "loupe",
+      "source": "./plugins/loupe",
+      "description": "Review, check and improve UI with a researched design library and exact numbers with sources. Perspectives lets Steve Jobs and Dieter Rams talk through your product.",
+      "category": "design",
+      "tags": ["design", "ui", "ux", "accessibility", "design-review"],
+      "homepage": "https://github.com/vishnu-agentic-dev/loupe",
+      "license": "MIT"
+    }
+  ]
+}

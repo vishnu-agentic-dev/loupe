@@ -1,0 +1,111 @@
+/* Fixture: triggers the CSS scan rules. The rule ID is named beside each trigger. */
+
+/* Y1: Inter as the main typeface. K1: cream page background. K10: raw colour (a tokens file exists). */
+body {
+  font-family: Inter, sans-serif;
+  background: #F4F1EA;
+  color: #222222;
+  margin: 0;
+  padding: 24px;
+}
+/* K1: terracotta accent */
+a { color: #D97757; }
+
+/* Y4: more than 8 font sizes, and one of 96px or more */
+.s1 { font-size: 11px; }
+.s2 { font-size: 12px; }
+.s3 { font-size: 13px; }
+.s4 { font-size: 15px; }
+.s5 { font-size: 17px; }
+.s6 { font-size: 19px; }
+.s7 { font-size: 22px; }
+.s8 { font-size: 28px; }
+.s9 { font-size: 36px; }
+.mega { font-size: 6rem; line-height: 1; margin: 12px 0; }
+
+/* Y2: Instrument Serif */
+.display { font-family: "Instrument Serif", serif; }
+/* Y3: eyebrow class and a small tracked-out capitals rule */
+.eyebrow { font-size: 12px; text-transform: uppercase; letter-spacing: 0.2em; }
+
+/* Y5: gradient text. K2: purple to blue gradient. */
+.gradient-text {
+  background: linear-gradient(90deg, #7c3aed, #3b82f6);
+  -webkit-background-clip: text;
+  color: transparent;
+}
+
+/* K3: blurred glow blob */
+.glow { width: 200px; height: 200px; background: #a78bfa; filter: blur(80px); }
+/* K4: glass */
+.glass { backdrop-filter: blur(12px); background: rgba(255, 255, 255, 0.4); }
+
+/* K6: the same soft shadow four times */
+.card, .feat, .inner, .box { box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1); }
+.box2 { box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1); }
+.box3 { box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1); }
+.box4 { box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1); }
+.box5 { box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1); }
+
+/* K7: coloured left border */
+.note { border-left: 4px solid #7c3aed; padding-left: 12px; }
+
+/* I3: two pulses */
+.live-dot { animation: pulse 1.5s infinite; width: 8px; height: 8px; border-radius: 50%; background: #16a34a; display: inline-block; }
+.badge-live { animation: pulse 2s infinite; }
+@keyframes pulse { 0% { opacity: 1; } 50% { opacity: 0.4; } 100% { opacity: 1; } }
+/* I4: a light that follows the cursor */
+.spotlight { background: radial-gradient(circle at var(--mouse-x) var(--mouse-y), #fff, transparent); }
+
+/* M2: transition all. M6: longer than 300ms. */
+.btn { transition: all 0.6s ease; }
+/* M3: animate a layout property */
+.bar { transition: width 0.2s ease-out; width: 40px; }
+.slide { animation: slide-in 0.2s ease-out; }
+@keyframes slide-in { from { left: -40px; } to { left: 0; } }
+/* M4: hover outside a hover media query. M7: no :active rule anywhere. */
+.btn:hover { background: #eee; }
+
+/* S6: outline removed, no other focus style (and no :focus-visible rule anywhere) */
+button:focus { outline: none; }
+
+/* Page rules */
+button, .btn { font-size: 16px; padding: 4px 8px; }
+.card { border-radius: 12px; padding: 16px; background: #fff; width: 320px; height: 200px; }
+.card .inner { border-radius: 10px; padding: 12px; background: #fafafa; width: 240px; height: 100px; }
+.features { display: flex; gap: 16px; margin: 24px 0; }
+.feat { flex: 1; padding: 16px; border: 1px solid #ddd; border-radius: 10px; background: #fff; }
+.tile { width: 48px; height: 48px; border-radius: 12px; background: #e0e7ff; display: flex; align-items: center; justify-content: center; margin-bottom: 12px; }
+.pill { display: inline-block; height: 28px; line-height: 28px; padding: 0 12px; border-radius: 999px; background: #e0e7ff; color: #3730a3; font-size: 13px; }
+.wide { width: 900px; height: 40px; background: #cfd8dc; }
+.narrow { width: 80px; word-break: break-all; }
+.muted { color: #aaaaaa; background: #dddddd; padding: 8px; }
+.tiny { display: inline-block; width: 20px; height: 20px; background: #ccc; }
+@media (prefers-color-scheme: dark) {
+  body { background: #111111; color: #e5e5e5; }
+  .dim { color: #3a3a3a; }
+}
+
+/* Y9: a third type family (the mono family does not count) */
+.third { font-family: Georgia, serif; }
+code { font-family: "Courier New", monospace; }
+/* Y10: justified text with no hyphens */
+.justify { text-align: justify; }
+/* Y11: line height in px */
+.tight { line-height: 22px; }
+/* L9: spacing off the scale (13px, 22px) */
+.gap-odd { margin: 13px 0; padding: 22px; }
+.gap-odd2 { margin-top: 13px; gap: 22px; }
+/* Y12: tiny text and thin small text (the .s1 rule above is 11px too) */
+.fine { font-size: 11px; }
+.thin { font-size: 14px; font-weight: 300; }
+/* K11 and L8: three accent hues, each on two primary buttons */
+.cta { color: #ffffff; border: 0; padding: 8px 16px; font-size: 16px; }
+.cta-a { background: #2563eb; }
+.cta-b { background: #16a34a; }
+.cta-c { background: #db2777; }
+/* S10: a link in running text with the colour of the text and no underline */
+.plain-link { color: #222222; }
+.plain-link a { color: inherit; text-decoration: none; }
+/* A11: a fixed-height box with hidden overflow. It holds two lines now and clips them when text spacing is raised. */
+.clip { width: 200px; height: 44px; overflow: hidden; margin: 0 0 12px; font-size: 14px; line-height: normal; }

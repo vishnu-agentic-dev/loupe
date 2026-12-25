@@ -1,0 +1,9 @@
+{
+  "name": "flawed-fixture",
+  "private": true,
+  "dependencies": {
+    "aos": "^2.3.4",
+    "lucide-react": "^0.400.0",
+    "react": "^18.0.0"
+  }
+}

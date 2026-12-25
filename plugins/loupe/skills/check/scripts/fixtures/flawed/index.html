@@ -1,0 +1,135 @@
+<!doctype html>
+<!-- A2: no lang attribute on the html tag (scan and page) -->
+<html>
+<head>
+<meta charset="utf-8">
+<title>Flawed fixture</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<!-- Fixture: every tell. The comment above each trigger names the rule. -->
+<section class="hero">
+  <!-- L4: a pill above the headline -->
+  <span class="pill">New</span>
+  <!-- Y2: one styled word in the headline. Y4: giant headline. Y6: first of two h1. -->
+  <h1 class="mega">Build <em>faster</em> today</h1>
+  <!-- L8 and K11: six accent buttons in the first screen, three hues. Y12: small text (.fine) and thin text (.thin) -->
+  <div class="ctas">
+    <button class="cta cta-a">One</button><button class="cta cta-a">Two</button>
+    <button class="cta cta-b">Three</button><button class="cta cta-b">Four</button>
+    <button class="cta cta-c">Five</button><button class="cta cta-c">Six</button>
+  </div>
+  <p class="fine">Fine print at eleven pixels.</p>
+  <p class="thin">Thin text at fourteen pixels.</p>
+  <!-- S10: a link in running text with no underline and the colour of the text -->
+  <p class="plain-link">Read the <a href="#guide">full guide</a> before you start.</p>
+  <!-- Y3: eyebrow -->
+  <p class="eyebrow">Introducing the platform</p>
+  <!-- C1: em dash -->
+  <p>Fast and simple — built for you.</p>
+  <!-- C2: middle dots -->
+  <p>Design &middot; Build &middot; Ship</p>
+  <!-- C3: buzzwords -->
+  <p>A seamless, powerful way to supercharge your team.</p>
+  <!-- C4: stack of short sentences -->
+  <p>Fast. Simple. Secure.</p>
+  <!-- C5: made-up numbers -->
+  <p>Trusted by 10,000+ teams. 10x faster than before.</p>
+  <!-- C8: fake urgency -->
+  <p>Only 3 left. Don't miss out.</p>
+  <!-- C6: emoji in a heading -->
+  <h2>🚀 Launch day</h2>
+  <!-- C7: arrows on buttons and links -->
+  <button>Get started →</button>
+  <button>Learn more →</button>
+  <a href="#more" class="btn">See pricing →</a>
+</section>
+
+<!-- Y6: second h1, then h2 followed by h4 -->
+<h1>Second title</h1>
+<h4>Skipped level</h4>
+
+<!-- L1 and L2: three icon cards in a row, each with an icon in a rounded tile above a heading -->
+<div class="features" data-aos="fade-up">
+  <div class="feat">
+    <div class="tile"><svg width="24" height="24" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/></svg></div>
+    <h3>Fast</h3><p>Short text.</p>
+  </div>
+  <div class="feat">
+    <div class="tile"><svg width="24" height="24" viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16"/></svg></div>
+    <h3>Secure</h3><p>Short text.</p>
+  </div>
+  <div class="feat">
+    <div class="tile"><svg width="24" height="24" viewBox="0 0 24 24"><path d="M4 20 L12 4 L20 20 Z"/></svg></div>
+    <h3>Simple</h3><p>Short text.</p>
+  </div>
+</div>
+
+<!-- K5: a card inside a card -->
+<div class="card"><p>Outer card</p><div class="inner"><p>Inner card</p></div></div>
+
+<!-- L3: numbered sections -->
+<div><span>01</span> First <span>02</span> Second <span>03</span> Third</div>
+
+<!-- K7: coloured left border -->
+<p class="note">A note with a coloured border.</p>
+
+<!-- L7: content wider than the screen, and a word broken across lines -->
+<div class="wide"></div>
+<p class="narrow">Supercalifragilisticexpialidocious</p>
+
+<!-- K8: grey text on colour. K9: low contrast in dark mode (.dim) -->
+<p class="muted">Grey text on a grey background.</p>
+<p class="dim">Dim text for dark mode.</p>
+
+<!-- Y8: a long line of body text -->
+<p>This paragraph is deliberately written as one long run of words so that, on a wide screen, each line holds far more than the eighty characters that a reader can follow with ease, which is what the line length check looks for in the rendered page.</p>
+
+<!-- S4: tap target under 44 px -->
+<a href="#x" class="tiny" aria-label="tiny link"></a>
+
+<!-- S5: a field with no label (the placeholder is the only label). A8: email field with no autocomplete. -->
+<input type="email" placeholder="Email">
+
+<!-- A1: image with no alt (scan and page). A4: positive tabindex. A5: vague link text (scan and page).
+     A6: button with only an icon and no name (page). A7: click handler on a div with no role. A8: see the email field above. -->
+<img src="data:image/gif;base64,R0lGODlhAQABAAAAACw=" width="10" height="10">
+<div tabindex="3">Focus order</div>
+<p><a href="#more">Click here</a></p>
+<button type="button"><svg width="16" height="16" viewBox="0 0 16 16"><circle cx="8" cy="8" r="6"/></svg></button>
+<div onclick="void 0">Not a button</div>
+
+<!-- Y9, Y10, Y11, L9: see style.css -->
+<p class="third justify tight gap-odd gap-odd2">Third family, justified, px line height, odd spacing. <code>mono</code></p>
+
+<!-- I3: a pulsing live dot. M4 and M7: see style.css. -->
+<span class="live-dot"></span>
+
+<!-- K3, K4: glow blob and glass -->
+<div class="glow"></div>
+<div class="glass">Glass</div>
+<div class="spotlight">Spotlight</div>
+<div class="bar"></div>
+<div class="slide"></div>
+
+<!-- A11: a box that clips its text once text spacing is raised (WCAG 1.4.12) -->
+<div class="clip">Two lines of text fit this box at normal spacing, but not when the spacing grows.</div>
+
+<!-- NET: a request that fails with 404 -->
+<img src="/missing.png" alt="" width="10" height="10">
+
+<!-- K10: a raw colour in a component (the fixture has tokens.css) -->
+<p style="color: #123456">Raw colour in markup</p>
+
+<!-- ERR: a console error and a page error -->
+<script>
+  console.error("demo console error");
+  setTimeout(function () { throw new Error("demo page error"); }, 10);
+  // I4: cursor light
+  document.addEventListener("mousemove", function (e) {
+    document.body.style.setProperty("--mouse-x", e.clientX + "px");
+  });
+</script>
+</body>
+</html>

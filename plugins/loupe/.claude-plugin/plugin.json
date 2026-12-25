@@ -1,0 +1,27 @@
+{
+  "name": "loupe",
+  "version": "1.0.0",
+  "description": "Design review and design knowledge for Claude Code. Review, check and improve UI with a researched design library (designers from Rams to Norman, HCI research, accessibility, motion, AI and voice UX, glanceable screens) and exact numbers with sources. Perspectives lets Steve Jobs and Dieter Rams talk through your product.",
+  "author": {
+    "name": "vishnu-agentic-dev",
+    "url": "https://github.com/vishnu-agentic-dev"
+  },
+  "homepage": "https://github.com/vishnu-agentic-dev/loupe",
+  "repository": "https://github.com/vishnu-agentic-dev/loupe",
+  "license": "MIT",
+  "keywords": [
+    "design",
+    "ui",
+    "ux",
+    "accessibility",
+    "design-review",
+    "design-system",
+    "hci"
+  ],
+  "network": {
+    "hosts": [
+      "localhost",
+      "127.0.0.1"
+    ]
+  }
+}

@@ -1,0 +1,10 @@
+/* Fixture: triggers the CSS rules Y13, Y14 and S11 (this file is not linked from index.html). */
+
+/* Y13: a font size in vw with no clamp and no rem term */
+.hero-title { font-size: 8vw; }
+
+/* Y14: bold on hover and on the selected tab shifts the layout */
+.tab:hover, .tab.active { font-weight: 700; }
+
+/* S11: field text under 16px makes iOS Safari zoom */
+input, select { font-size: 14px; }
